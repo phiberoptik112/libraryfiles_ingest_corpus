@@ -1,0 +1,20 @@
+# PDF Corpus Configuration
+
+# Database
+db_path: "./corpus.db"
+
+# Ollama embeddings
+ollama:
+  host: "http://localhost:11434"
+  model: "nomic-embed-text"
+
+# Chunking parameters
+chunking:
+  chunk_size: 600        # words
+  chunk_overlap: 80      # words
+  min_chunk_size: 50     # words
+
+# Search defaults
+search:
+  k: 5
+  threshold: 0.40
